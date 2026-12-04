@@ -131,7 +131,7 @@ netmore/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/UvinduKumarage-code/netmore.git](https://github.com/UvinduKumarage-code/netmore.git)
+git clone [https://github.com/UvinduKumarage-code/netmore-network-monitoring-and-lan-diagnostics-system.git](https://github.com/UvinduKumarage-code/netmore-network-monitoring-and-lan-diagnostics-system.git)
 
 cd netmore
 ```
