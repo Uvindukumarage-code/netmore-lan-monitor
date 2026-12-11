@@ -2,7 +2,7 @@
   <img src="netmore_logo.jpg" alt="NetMore Logo" width="120" />
 </div>
 
-# NetMore — Zero-Dependency Network Monitoring & LAN Diagnostics System
+# NetMore - Zero-Dependency Network Monitoring & LAN Diagnostics System
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B%20Standard%20Library-3776AB?logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/Storage-SQLite3-003B57?logo=sqlite&logoColor=white)
